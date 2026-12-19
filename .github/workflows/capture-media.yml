@@ -72,6 +72,8 @@ jobs:
           path: .codeframe
 
       - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: .codeframe/package.json
 
       - uses: actions/setup-node@v4
         with:
@@ -155,6 +157,11 @@ jobs:
           chrome-version: ${{ steps.detect.outputs.chrome_version }}
           install-dependencies: true
 
+      - name: Install Playwright FFmpeg & system deps for branded Chrome
+        if: steps.detect.outputs.chrome_version != '' && steps.detect.outputs.playwright_browsers == ''
+        working-directory: .codeframe
+        run: npx playwright install --with-deps ffmpeg
+
       - name: Install Playwright browsers (${{ steps.detect.outputs.playwright_browsers }})
         if: steps.detect.outputs.playwright_browsers != ''
         working-directory: .codeframe
@@ -203,11 +210,15 @@ jobs:
           node ./scripts/run-codeframe.mjs record "${ARGS[@]}"
 
       - name: Commit generated media
+        if: steps.detect.outputs.chrome_version != '' || steps.detect.outputs.playwright_browsers != ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add publications
+          if [ -e publications ]; then
+            git add publications
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "Update captured publication videos, GIFs, and screenshots"
+            git pull --rebase origin "${{ github.ref_name }}"
             git push
           fi

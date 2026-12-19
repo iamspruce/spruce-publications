@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "version": "1.0.0",
+  "packageManager": "pnpm@11.16.0",
   "description": "Interactive demos, recorded videos/GIFs, step screenshots, and drafts for Spruce Emmanuel's technical publications.",
   "scripts": {
     "dev": "node ./scripts/run-codeframe.mjs dev",
