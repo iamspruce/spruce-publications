@@ -50,7 +50,8 @@
         ]
       },
       "video": {
-        "src": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/anchored.webm",
+        "src": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/anchored.mp4",
+        "fallbackSrc": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/anchored.webm",
         "poster": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/anchored.jpg"
       }
     },
@@ -91,7 +92,8 @@
         ]
       },
       "video": {
-        "src": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/auto-flip.webm",
+        "src": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/auto-flip.mp4",
+        "fallbackSrc": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/auto-flip.webm",
         "poster": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/auto-flip.jpg"
       }
     }
