@@ -1,0 +1,101 @@
+{
+  "title": "CSS Anchor Positioning & Auto-Flip",
+  "activeFile": "styles.css",
+  "autoRun": true,
+  "hiddenFiles": [
+    "base.css",
+    "main.js"
+  ],
+  "requires": [
+    "anchor-name: --pin",
+    "position-anchor: --pin"
+  ],
+  "record": {
+    "browser": "chromium",
+    "theme": "light",
+    "flags": [
+      "--enable-experimental-web-platform-features"
+    ],
+    "viewport": {
+      "width": 680,
+      "height": 420
+    },
+    "initialDelayMs": 500,
+    "outroDelayMs": 850
+  },
+  "steps": [
+    {
+      "id": "anchored",
+      "title": "Basic Anchor",
+      "record": {
+        "actions": [
+          {
+            "type": "drag",
+            "from": "#pin",
+            "offsetX": 0,
+            "offsetY": -190,
+            "steps": 34
+          },
+          {
+            "type": "wait",
+            "ms": 800
+          },
+          {
+            "type": "drag",
+            "from": "#pin",
+            "offsetX": 0,
+            "offsetY": 160,
+            "steps": 30
+          }
+        ]
+      },
+      "video": {
+        "src": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/anchored.mp4",
+        "fallbackSrc": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/anchored.webm",
+        "poster": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/anchored.jpg"
+      }
+    },
+    {
+      "id": "auto-flip",
+      "title": "Auto-Flip Fallback",
+      "record": {
+        "actions": [
+          {
+            "type": "drag",
+            "from": "#pin",
+            "offsetX": 0,
+            "offsetY": -190,
+            "steps": 34
+          },
+          {
+            "type": "wait",
+            "ms": 700
+          },
+          {
+            "type": "drag",
+            "from": "#pin",
+            "offsetX": 0,
+            "offsetY": 335,
+            "steps": 38
+          },
+          {
+            "type": "wait",
+            "ms": 700
+          },
+          {
+            "type": "drag",
+            "from": "#pin",
+            "offsetX": 0,
+            "offsetY": -155,
+            "steps": 28
+          }
+        ]
+      },
+      "video": {
+        "src": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/auto-flip.mp4",
+        "fallbackSrc": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/auto-flip.webm",
+        "poster": "/publications/css-anchor-positioning/media/recordings/01-auto-flip/auto-flip.jpg"
+      }
+    }
+  ]
+}

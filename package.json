@@ -1,0 +1,13 @@
+{
+  "name": "spruce-publications",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Interactive demos, recorded videos/GIFs, step screenshots, and drafts for Spruce Emmanuel's technical publications.",
+  "scripts": {
+    "dev": "node ./scripts/run-codeframe.mjs dev",
+    "record": "node ./scripts/run-codeframe.mjs record",
+    "screenshot": "node ./scripts/run-codeframe.mjs screenshot",
+    "capture": "node ./scripts/run-codeframe.mjs capture"
+  }
+}

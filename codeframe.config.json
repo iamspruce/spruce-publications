@@ -1,0 +1,8 @@
+{
+  "examplesDir": "publications",
+  "mediaScope": "publication",
+  "watermark": {
+    "name": "Spruce_Emmanuel",
+    "avatar": "./assets/spruce-avatar.png"
+  }
+}
